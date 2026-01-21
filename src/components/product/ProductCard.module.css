@@ -1,0 +1,126 @@
+.card {
+  display: block;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: #fff;
+  overflow: hidden;
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.card:hover {
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+  transform: translateY(-4px);
+}
+
+/* IMAGE */
+.imageWrapper {
+  position: relative;
+  overflow: hidden;
+  background: #f9fafb;
+}
+
+.imageWrapper img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}
+
+/* DISCOUNT BADGE */
+.badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #dc2626;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* INFO */
+.info {
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.title {
+  font-size: 15px;
+  font-weight: 500;
+  color: #111827;
+  line-height: 1.4;
+  min-height: 42px;
+}
+
+/* RATING */
+.rating {
+  font-size: 13px;
+  color: #f59e0b;
+}
+
+.rating span {
+  color: #6b7280;
+  font-size: 12px;
+}
+
+/* PRICE */
+.priceRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 6px 0 10px;
+}
+
+.price {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.originalPrice {
+  font-size: 14px;
+  color: #6b7280;
+  text-decoration: line-through;
+}
+
+/* CTA */
+.cta {
+  width: 100%;
+  padding: 10px;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.cta:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+/* MOBILE OPTIMIZATION */
+@media (max-width: 768px) {
+  .imageWrapper img {
+    height: 180px;
+  }
+
+  .title {
+    font-size: 14px;
+  }
+
+  .price {
+    font-size: 16px;
+  }
+}
